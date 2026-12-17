@@ -1,0 +1,1 @@
+MsgBox "foooooooood",vbOkOnly,"VIRUS!!!"
